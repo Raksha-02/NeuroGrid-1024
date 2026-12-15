@@ -1,0 +1,19 @@
+Design Name: snn_cluster_macro
+Run Directory: /openlane/designs/snn_cluster_macro/runs/tile_64n
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/snn_cluster_macro/runs/tile_64n/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/snn_cluster_macro/runs/tile_64n/logs/signoff/38-snn_cluster_macro.lef.lvs.log
+Number of nets: 9077                       |Number of nets: 9077                       
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/snn_cluster_macro/runs/tile_64n/logs/signoff/40-arc.log
+Pin violations: 32
+Net violations: 28

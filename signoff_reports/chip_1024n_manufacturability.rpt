@@ -1,0 +1,19 @@
+Design Name: openspike_x_chip
+Run Directory: /openlane/designs/openspike_x_chip/runs/chip_1024n_v6
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/openspike_x_chip/runs/chip_1024n_v6/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/openspike_x_chip/runs/chip_1024n_v6/logs/signoff/38-openspike_x_chip.lef.lvs.log
+Number of nets: 1658                       |Number of nets: 1658                       
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/openspike_x_chip/runs/chip_1024n_v6/logs/signoff/40-arc.log
+Pin violations: 56
+Net violations: 45
